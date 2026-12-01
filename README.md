@@ -68,4 +68,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 ![Xaml](https://img.shields.io/badge/Xaml-blueviolet) https://learn.microsoft.com/zh-tw/dotnet/desktop/wpf/xaml/
 
+![C#](https://img.shields.io/badge/Xaml-blueviolet)
+
 ![Learn WinUI3](https://img.shields.io/badge/WinUI-blueviolet) https://github.com/PacktPublishing/Learn-WinUI-3-Second-Edition
